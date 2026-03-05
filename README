@@ -1,0 +1,112 @@
+# 🎮 2048 Merge Game
+
+A browser-based **2048 puzzle game** built using **HTML, CSS, and JavaScript**.  
+The objective of the game is to merge tiles with the same number until you reach the **2048 tile**.
+
+The game supports both **desktop keyboard controls** and **mobile swipe gestures**, making it playable across devices.
+
+---
+
+## 🚀 Features
+
+- Classic **2048 gameplay**
+- 4x4 interactive grid
+- Tile merging mechanics
+- Smooth tile movement
+- Score tracking
+- Best score saved using **localStorage**
+- Restart / New Game button
+- Mobile-friendly swipe controls
+- Responsive design for all screen sizes
+
+---
+
+## 🎯 How to Play
+
+### Desktop Controls
+Use the **Arrow Keys**:
+- ⬆ Up Arrow
+- ⬇ Down Arrow
+- ⬅ Left Arrow
+- ➡ Right Arrow
+
+### Mobile Controls
+Swipe in any direction:
+- Swipe Up
+- Swipe Down
+- Swipe Left
+- Swipe Right
+
+### Game Rules
+
+- Tiles with the same number **merge when they collide**.
+- Example:  
+  **2 + 2 → 4**  
+  **4 + 4 → 8**
+- After each move, a new tile (**2 or 4**) appears on the board.
+- The goal is to create the **2048 tile**.
+- The game ends when the board is full and no moves remain.
+
+---
+
+## 🛠 Tech Stack
+
+- **HTML5** – Game layout
+- **CSS3** – Styling and animations
+- **JavaScript (Vanilla JS)** – Game logic
+- **LocalStorage API** – Best score storage
+
+---
+
+## 📂 Project Structure
+
+2048-game/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+
+git clone https://github.com/your-username/2048-game.git
+
+2. Open the project folder
+
+cd 2048-game
+
+3. Run the game
+
+Open **index.html** in your browser.
+
+No installation or dependencies required.
+
+---
+
+## 📱 Mobile Support
+
+- Swipe gesture detection
+- Responsive board layout
+- Touch-friendly UI
+- Works on Android and iOS browsers
+
+---
+
+## 🔥 Future Improvements
+
+- Tile merge animations
+- Dark mode
+- Sound effects
+- Undo move feature
+- Leaderboard system
+- Win screen when reaching 2048
+
+---
+
+## 📜 License
+
+This project is open-source and free to use.
